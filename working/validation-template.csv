@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,Valid StockMovement created with MOVEMENT-0001 SKU-001 in qty 11 WH-B and no error,Created MOVEMENT-0001 with qty 11,PASS,Terminal output: T01 Passed: Created MOVEMENT-0001 with qty 11
+T02,Missing or empty input,Rejected with IllegalArgumentException without silently replacing blank ID,Rejected empty ID with movementId cannot be null or blank.,PASS,Terminal output: T02 Passed: Rejected empty ID -> movementId cannot be null or blank.
+T03,Constraint violation,Rejected with IllegalArgumentException for non-positive quantity,Rejected negative quantity with quantity must be greater than 0.,PASS,Terminal output: T03 Passed: Rejected negative quantity -> quantity must be greater than 0.
